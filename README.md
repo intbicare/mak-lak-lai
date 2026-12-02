@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 # มากหลากหลาย · Mak Lak Lai
 
 หน้าแนะนำร้านขนมไทยแบบสแตติก สร้างด้วย HTML, CSS และ JavaScript โดยไม่ต้องติดตั้งแพ็กเกจ
