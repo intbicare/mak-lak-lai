@@ -1,0 +1,104 @@
+Warning: fs was declared with const; use let for reassignable variables.
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4eb">
+  <meta name="description" content="มากหลากหลาย — พื้นที่เล็ก ๆ สำหรับขนมไทยหลากสี หลากรส และความสุขในคำพอดี">
+  <title>มากหลากหลาย — ขนมไทยในมุมใหม่</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="มากหลากหลาย กลับไปด้านบน">
+      <span class="wordmark-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="wordmark-name">มากหลากหลาย<small>MAK LAK LAI · ขนมไทย</small></span>
+    </a>
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="#story">เรื่องของเรา</a>
+      <a href="#sweets">ขนมของเรา</a>
+    </nav>
+    <a class="nav-note" href="#sweets"><span class="note-dot"></span> สำรวจขนม</a>
+    <button class="menu-toggle" aria-label="เปิดเมนู" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>THAI SWEETS, WITH A LITTLE TWIST</span><i></i></p>
+        <h1 id="hero-title">ขนมไทย<br><em>หลากหลายแบบ</em></h1>
+        <p class="hero-description">ร้านขนมไทยที่รวมรสชาติและสีสันไว้หลากหลาย</p>
+        <a class="text-link" href="#story"><span>มารู้จักร้านกัน</span><b aria-hidden="true">↘</b></a>
+        <div class="hero-caption"><span>01 / 05</span><span>ขนมถ้วย · หอมละมุนในถ้วยใบเล็ก</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap"><img src="assets/khanom-thuai.png" alt="ขนมถ้วยกะทิในถ้วยเซรามิกบนใบตอง" fetchpriority="high"></div>
+        <div class="hero-sticker" aria-label="ทำวันธรรมดาให้น่าจดจำ"><span>ทำวันธรรมดา</span><b>ให้น่าจดจำ</b><i>✳</i></div>
+        <span class="hero-vertical" aria-hidden="true">A LITTLE SWEETNESS GOES A LONG WAY</span>
+      </div>
+      <div class="hero-bottom"><span>ขนมไทยหลากหลาย ในแบบที่เป็นเรา</span><span>เลื่อนลงเพื่อทำความรู้จัก <b>↓</b></span></div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker"><span>01 — OUR LITTLE WORLD</span><span>เรื่องของมากหลากหลาย</span></div>
+      <div class="intro-grid">
+        <h2>ขนมไทย<br>หลากหลาย<br><em>ให้เลือกชิม</em></h2>
+        <div class="intro-text">
+          <span class="sun-mark" aria-hidden="true">✳</span>
+          <p>มากหลากหลาย ร้านขนมไทยที่อยากชวนทุกคนมารู้จักขนมคุ้นตาในสีสันและรสชาติที่ต่างกัน</p>
+          <p>แวะมาชิมขนมไทยหลากหลายแบบในบรรยากาศสบาย ๆ</p>
+          <a class="text-link" href="#sweets"><span>ดูขนมที่เราอยากแนะนำ</span><b aria-hidden="true">↘</b></a>
+        </div>
+      </div>
+      <div class="intro-rule"><span>ขนมไทยที่คุ้นเคย หลากหลายรสชาติ</span><span>SOMETHING SWEET, MADE FOR SHARING</span></div>
+    </section>
+
+    <section class="sweets section-pad" id="sweets">
+      <div class="section-kicker"><span>02 — A TASTE OF THAI</span><span>ขนมที่ชวนให้รู้จัก</span></div>
+      <div class="sweets-heading"><h2>ขนมไทย<br><em>น่าลองชิม</em></h2><p>ขนมไทยหลากหลาย เลือกชิมได้ตามชอบ</p></div>
+      <div class="sweet-grid">
+        <article class="sweet-card card-large">
+          <div class="sweet-photo"><img src="assets/khanom-chan-bai-toei.png" alt="ขนมชั้นสีเขียวใบเตยเรียงบนจานใบตอง" loading="lazy"><span class="photo-index">01</span></div>
+          <div class="sweet-meta"><div><p class="sweet-type">PANDAN · LAYERED</p><h3>ขนมชั้นใบเตย</h3></div><span class="sweet-symbol" aria-hidden="true">✳</span></div>
+          <p class="sweet-desc">หอมใบเตย เนื้อนุ่มเป็นชั้น</p>
+        </article>
+        <article class="sweet-card card-small card-offset">
+          <div class="sweet-photo"><img src="assets/khanom-chan-an-chan.png" alt="ขนมชั้นสีน้ำเงินอัญชันสองชิ้น" loading="lazy"><span class="photo-index">02</span></div>
+          <div class="sweet-meta"><div><p class="sweet-type">BUTTERFLY PEA · LAYERED</p><h3>ขนมชั้นอัญชัน</h3></div></div>
+          <p class="sweet-desc">ขนมชั้นสีอัญชัน เนื้อนุ่ม</p>
+        </article>
+        <article class="sweet-card card-small">
+          <div class="sweet-photo"><img src="assets/khanom-mu-kaeng.png" alt="ขนมหม้อแกงเนื้อนุ่ม แต่งหน้าด้วยหอมเจียว" loading="lazy"><span class="photo-index">03</span></div>
+          <div class="sweet-meta"><div><p class="sweet-type">GOLDEN · COCONUT</p><h3>ขนมหม้อแกง</h3></div></div>
+          <p class="sweet-desc">เนื้อนุ่ม หอมหวาน โรยหน้าด้วยหอมเจียว</p>
+        </article>
+        <article class="sweet-card card-large card-last">
+          <div class="sweet-photo"><img src="assets/khanom-tom.png" alt="มันสำปะหลังคลุกมะพร้าวขูด" loading="lazy"><span class="photo-index">04</span></div>
+          <div class="sweet-meta"><div><p class="sweet-type">COCONUT · SOFT & CHEWY</p><h3>มันสำปะหลังคลุกมะพร้าว</h3></div><span class="sweet-symbol" aria-hidden="true">✳</span></div>
+          <p class="sweet-desc">มันสำปะหลังเนื้อนุ่ม คลุกมะพร้าวขูด</p>
+        </article>
+      </div>
+      <div class="gallery-footnote"><span>ขนมแต่ละแบบ มีรสชาติเป็นเอกลักษณ์</span><span>MAK LAK LAI · SWEET THINGS, THAI SOUL</span></div>
+    </section>
+
+    <section class="closing section-pad">
+      <div class="closing-flower" aria-hidden="true">✳</div>
+      <p class="eyebrow"><span>THERE'S ALWAYS ROOM FOR SOMETHING SWEET</span></p>
+      <h2>แวะมา<br><em>ชิมขนมกัน</em></h2>
+      <p class="closing-copy">ขอบคุณที่แวะมารู้จักร้านมากหลากหลาย</p>
+      <a class="closing-link" href="#top">กลับไปเริ่มต้นอีกครั้ง <span>↑</span></a>
+      <div class="closing-line"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a href="#top" class="footer-brand">มากหลากหลาย</a><span>ขนมไทยหลากหลายแบบ</span><span>MAK LAK LAI © 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
